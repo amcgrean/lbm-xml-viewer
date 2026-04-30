@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LBM EDI Viewer — Sign In</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(135deg,#172033,#31415f);min-height:100vh;display:flex;align-items:center;justify-content:center;color:#142033}
+    .card{background:#fff;border-radius:20px;padding:40px 36px;width:100%;max-width:380px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+    h1{font-size:22px;font-weight:900;margin-bottom:4px;color:#142033}
+    .sub{font-size:13px;color:#64748b;margin-bottom:28px;line-height:1.4}
+    label{display:block;font-size:12px;font-weight:800;color:#64748b;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+    input[type=password]{width:100%;border:1px solid #dbe3ef;border-radius:12px;padding:13px 14px;font-size:18px;letter-spacing:.25em;color:#142033;background:#f8fafc;outline:none;transition:border-color .15s}
+    input[type=password]:focus{border-color:#1d4ed8;background:#fff}
+    button{width:100%;margin-top:16px;border:0;border-radius:12px;background:#1d4ed8;color:#fff;font-size:15px;font-weight:800;padding:14px;cursor:pointer;transition:background .15s}
+    button:hover{background:#1e40af}
+    button:disabled{opacity:.5;cursor:not-allowed}
+    .error{margin-top:14px;background:#fff1f2;border:1px solid #fecdd3;color:#9f1239;padding:11px 14px;border-radius:10px;font-size:13px;display:none}
+    .error.show{display:block}
+    .logo{display:block;width:40px;height:40px;background:linear-gradient(135deg,#1d4ed8,#3b82f6);border-radius:10px;margin-bottom:20px}
+  </style>
+</head>
+<body>
+<div class="card">
+  <span class="logo"></span>
+  <h1>LBM EDI Viewer</h1>
+  <p class="sub">Enter your PIN to access the invoice audit viewer.</p>
+  <label for="pin">PIN</label>
+  <input type="password" id="pin" inputmode="numeric" maxlength="20" placeholder="••••" autocomplete="current-password" autofocus />
+  <button id="loginBtn">Sign in</button>
+  <div class="error" id="err">Incorrect PIN. Please try again.</div>
+</div>
+<script>
+  const pin = document.getElementById('pin');
+  const btn = document.getElementById('loginBtn');
+  const err = document.getElementById('err');
+
+  async function attempt() {
+    const val = pin.value.trim();
+    if (!val) return;
+    btn.disabled = true;
+    btn.textContent = 'Checking…';
+    err.classList.remove('show');
+    try {
+      const res = await fetch('/api/auth', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ pin: val })
+      });
+      if (res.ok) {
+        const dest = new URLSearchParams(location.search).get('next') || '/';
+        location.href = dest;
+      } else {
+        err.classList.add('show');
+        pin.value = '';
+        pin.focus();
+        btn.disabled = false;
+        btn.textContent = 'Sign in';
+      }
+    } catch {
+      err.textContent = 'Network error — please try again.';
+      err.classList.add('show');
+      btn.disabled = false;
+      btn.textContent = 'Sign in';
+    }
+  }
+
+  btn.onclick = attempt;
+  pin.addEventListener('keydown', e => { if (e.key === 'Enter') attempt(); });
+</script>
+</body>
+</html>
