@@ -13,15 +13,29 @@
     .toolbar{display:grid;grid-template-columns:1.1fr .7fr .7fr .7fr auto;gap:12px;align-items:end;padding:16px;margin-bottom:16px}label{display:block;font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px} input[type=text],select,input[type=file]{width:100%;border:1px solid var(--line);border-radius:12px;padding:11px 12px;background:#fff;color:var(--ink)}
     button{border:0;border-radius:12px;background:var(--accent);color:#fff;font-weight:800;padding:12px 14px;cursor:pointer}button.secondary{background:#e8eef8;color:#1c2d4a}button.danger{background:#fee2e2;color:#991b1b}button:disabled{opacity:.45;cursor:not-allowed}
     .stats{display:grid;grid-template-columns:repeat(7,minmax(130px,1fr));gap:12px;margin-bottom:16px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:var(--shadow)}.stat .v{font-size:22px;font-weight:900}.stat .k{font-size:11px;color:var(--muted);margin-top:4px;text-transform:uppercase;letter-spacing:.04em}.stat.bad{border-color:#fecdd3;background:var(--badbg)}.stat.warn{border-color:#fed7aa;background:var(--warnbg)}
-    .tabs{display:flex;gap:8px;margin:8px 0 14px;flex-wrap:wrap}.tab{background:#e8eef8;color:#1c2d4a}.tab.active{background:var(--accent);color:white}.panel{padding:16px;overflow:hidden}.bar{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px;flex-wrap:wrap}.actions{display:flex;gap:8px;flex-wrap:wrap}.hint{font-size:13px;color:var(--muted);margin:4px 0 0}.tablewrap{overflow:auto;max-height:62vh;border:1px solid var(--line);border-radius:12px}table{width:100%;border-collapse:collapse;background:white;font-size:13px}th,td{padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap;user-select:text}th{position:sticky;top:0;background:#eef3fb;text-align:left;z-index:2}tr:hover td{background:#f8fbff}.money{text-align:right;font-variant-numeric:tabular-nums}.negative{color:var(--bad);font-weight:800}.copyable{cursor:copy}.copyable:hover{outline:2px solid #bfdbfe;outline-offset:-2px;background:#eff6ff!important}.flag-bad{background:var(--badbg)!important;color:var(--bad);font-weight:800}.flag-warn{background:var(--warnbg)!important;color:var(--warn);font-weight:800}.flag-ok{background:var(--goodbg)!important;color:var(--good);font-weight:800}.pill{display:inline-block;border-radius:999px;padding:3px 8px;font-size:12px;font-weight:800;margin:1px 2px}.pill.bad{background:#fee2e2;color:#991b1b}.pill.warn{background:#ffedd5;color:#9a3412}.pill.ok{background:#d1fae5;color:#065f46}.pre{white-space:pre;user-select:text;font-family:Consolas,Menlo,monospace;font-size:12px;line-height:1.45;background:#0f172a;color:#dbeafe;border-radius:12px;padding:14px;overflow:auto;max-height:62vh}.hidden{display:none}.error{background:#fff1f2;border:1px solid #fecdd3;color:#9f1239;padding:12px;border-radius:12px;margin-bottom:12px}.toast{position:fixed;bottom:18px;right:18px;background:#111827;color:#fff;padding:10px 13px;border-radius:10px;box-shadow:var(--shadow);opacity:0;transform:translateY(8px);transition:.2s}.toast.show{opacity:1;transform:translateY(0)}
+    .tabs{display:flex;gap:8px;margin:8px 0 14px;flex-wrap:wrap}.tab{background:#e8eef8;color:#1c2d4a}.tab.active{background:var(--accent);color:white}.panel{padding:16px;overflow:hidden}.bar{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px;flex-wrap:wrap}.actions{display:flex;gap:8px;flex-wrap:wrap}.hint{font-size:13px;color:var(--muted);margin:4px 0 0}.tablewrap{overflow:auto;max-height:62vh;border:1px solid var(--line);border-radius:12px}table{width:100%;border-collapse:collapse;background:white;font-size:13px}th,td{padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap;user-select:text}th{position:sticky;top:0;background:#eef3fb;text-align:left;z-index:2}tr:hover td{background:#f8fbff}.money{text-align:right;font-variant-numeric:tabular-nums}.negative{color:var(--bad);font-weight:800}.copyable{cursor:copy}.copyable:hover{outline:2px solid #bfdbfe;outline-offset:-2px;background:#eff6ff!important}.flag-bad{background:var(--badbg)!important;color:var(--bad);font-weight:800}.flag-warn{background:var(--warnbg)!important;color:var(--warn);font-weight:800}.flag-ok{background:var(--goodbg)!important;color:var(--good);font-weight:800}.pre{white-space:pre;user-select:text;font-family:Consolas,Menlo,monospace;font-size:12px;line-height:1.45;background:#0f172a;color:#dbeafe;border-radius:12px;padding:14px;overflow:auto;max-height:62vh}.hidden{display:none}.error{background:#fff1f2;border:1px solid #fecdd3;color:#9f1239;padding:12px;border-radius:12px;margin-bottom:12px}.toast{position:fixed;bottom:18px;right:18px;background:#111827;color:#fff;padding:10px 13px;border-radius:10px;box-shadow:var(--shadow);opacity:0;transform:translateY(8px);transition:.2s}.toast.show{opacity:1;transform:translateY(0)}
     /* Invoice drill-down */
     .expand-btn{cursor:pointer;text-align:center;color:var(--accent);font-size:12px;padding:9px 10px;user-select:none;white-space:nowrap}.expand-btn:hover{background:#eff6ff!important}.inv-row:hover .expand-btn{background:#f0f7ff}.detail-row>td{padding:0!important;border-bottom:2px solid var(--accent)}.detail-inner{padding:14px 16px;background:#f1f5fb}.detail-inner>strong{font-size:13px;color:var(--accent);display:block;margin-bottom:10px}.detail-table{width:100%;border-collapse:collapse;font-size:12px;background:white;border-radius:8px;overflow:hidden;border:1px solid var(--line);margin-top:6px}.detail-table th,.detail-table td{padding:7px 10px;border-bottom:1px solid var(--line);white-space:nowrap}.detail-table th{background:#eef3fb;position:sticky;top:0;font-size:11px;text-transform:uppercase;letter-spacing:.04em}.detail-table tr:last-child td{border-bottom:none}.detail-table tr:hover td{background:#f0f7ff}.detail-table .money{text-align:right;font-variant-numeric:tabular-nums}.detail-table .negative{color:var(--bad);font-weight:800}
+    /* Saved files panel */
+    .saved-panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);margin-bottom:16px;overflow:hidden}.saved-hdr{display:flex;justify-content:space-between;align-items:center;padding:13px 18px;cursor:pointer;user-select:none}.saved-hdr h3{margin:0;font-size:14px;font-weight:800;color:var(--ink)}.saved-hdr span{font-size:12px;color:var(--muted)}.saved-body{border-top:1px solid var(--line);padding:14px 18px}.saved-table{width:100%;font-size:13px;border-collapse:collapse}.saved-table th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);padding:5px 8px;border-bottom:1px solid var(--line);font-weight:800}.saved-table td{padding:8px 8px;border-bottom:1px solid #f0f4f8;vertical-align:middle}.saved-table tr:last-child td{border-bottom:none}.saved-table tr:hover td{background:#f8fbff}.saved-empty{color:var(--muted);font-size:13px;padding:8px 0}
+    /* EDI Form View */
+    .form-nav-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.form-nav-bar button{padding:8px 14px}.edi-form-wrap{overflow:auto;max-height:70vh;border:1px solid var(--line);border-radius:12px;margin-top:12px}.edi-form{min-width:1280px;width:100%;border-collapse:collapse;font-size:12px;font-family:Arial,sans-serif}.edi-form td{padding:3px 7px;vertical-align:middle;white-space:nowrap;border-right:1px solid rgba(0,0,0,.08)}.ef-top{background:#0d2137;color:white}.ef-top td{color:#90b8d8;border-right-color:rgba(255,255,255,.1)}.ef-top b{color:white}.ef-ver{background:#152d4a;color:#7090b0;font-size:11px;padding:2px 8px}.ef-ver td{border-right:none}.ef-invhdr{background:#1a3a6b;color:white;font-size:11px;font-weight:700;border-bottom:1px solid #0d2550}.ef-invhdr td{border-right-color:rgba(255,255,255,.15)}.ef-invdata td{border-right:1px solid #dde4ef;border-bottom:1px solid #dde4ef;background:white;font-size:12px}.ef-addrhdr{background:#c0ccdf;color:#1a2a40;font-size:11px;font-weight:700}.ef-addrhdr td{border-right:1px solid #a8b8cc}.ef-addrdata td{border-right:1px solid #dde4ef;border-bottom:1px solid #dde4ef;background:#fafcff;font-size:12px}.ef-cmt{background:#dff0df}.ef-cmt td{border-bottom:1px solid #b8d8b8;font-size:12px;border-right:1px solid #c0d8c0}.ef-cmt .lbl{color:#336633;font-weight:700;font-size:11px}.ef-sachdr{background:#dcdcf0;color:#333;font-size:11px;font-style:italic}.ef-sachdr td{border-right:1px solid #c0c0e0}.ef-sacdata td{border-right:1px solid #e4e4f4;border-bottom:1px solid #eeeef8;background:white;font-size:12px}.ef-linehdr{background:#1a3a6b;color:white;font-size:11px;font-weight:700}.ef-linehdr td{border-right-color:rgba(255,255,255,.15)}.ef-linedata td{border-right:1px solid #dde4ef;border-bottom:1px solid #dde4ef;background:white;font-size:12px}.ef-linesachdr{background:#d8d8d8;color:#555;font-size:10px;font-style:italic}.ef-linesachdr td{border-right:1px solid #c8c8c8}.ef-linesacdata td{border-right:1px solid #e0e0e0;border-bottom:1px solid #e0e0e0;background:#f2f2f2;font-size:11px;color:#555}.ef-r{text-align:right}.ef-separator td{background:#f0f4f8;border-bottom:2px solid #dde4ef;height:2px;padding:0}
     @media(max-width:1050px){main,header{padding-left:16px;padding-right:16px}.pastegrid,.toolbar{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}
+    @media print{header,.saved-panel,.pastebox,.toolbar,.stats,.tabs,.bar,#invoices,#lines,#flags,#summary,#raw,.form-nav-bar,.actions{display:none!important}#formview{display:block!important;padding:0!important}.edi-form-wrap{max-height:none;overflow:visible;border:none;border-radius:0;margin-top:0}.edi-form{min-width:unset;width:100%}}
   </style>
 </head>
 <body>
-<header><h1>LBM EDI Invoice Audit Viewer</h1><p>Paste raw XML, upload a file, or drag/drop XML. Parses ECForm invoice transmissions (R810) into invoice, line item, vendor/PO, and audit views. Click the ▶ button on any invoice row to expand its detail lines. Everything runs locally in your browser.</p></header>
+<header><h1>LBM EDI Invoice Audit Viewer</h1><p>Paste raw XML, upload a file, or drag/drop. Parses ECForm invoice transmissions (R810) into audit, line item, and form views. Transmissions are saved automatically to the history panel. Click ▶ on any invoice row to expand its line items.</p></header>
 <main>
+  <!-- Saved transmissions panel -->
+  <section class="saved-panel" id="savedPanel">
+    <div class="saved-hdr" id="savedHdr">
+      <h3>&#128190; Saved Transmissions</h3>
+      <span id="savedToggleLabel">Loading…</span>
+    </div>
+    <div class="saved-body hidden" id="savedBody"></div>
+  </section>
+
   <section class="pastebox">
     <div class="pastegrid">
       <div><label>Paste raw XML here</label><textarea id="xmlInput" placeholder="Paste the full XML transmission here, then click Parse XML..."></textarea></div>
@@ -30,7 +44,7 @@
         <button id="clearBtn" class="danger">Clear pasted XML</button>
         <button id="loadSample" class="secondary">Load sample.xml</button>
         <div><label>Or choose XML file</label><input id="file" type="file" accept=".xml,.txt,text/xml,application/xml" /></div>
-        <div id="drop" class="drop">Drag and drop an XML/TXT file here. Pasted data stays in the box so you can edit and re-parse.</div>
+        <div id="drop" class="drop">Drag and drop an XML/TXT file here.</div>
       </div>
     </div>
   </section>
@@ -42,32 +56,207 @@
     <div><button id="copyVisible" class="secondary" disabled>Copy active tab</button></div>
   </section>
   <div id="error" class="error hidden"></div><section class="stats" id="stats"></section>
-  <div class="tabs"><button class="tab active" data-tab="invoices">Invoices</button><button class="tab" data-tab="lines">Line Items</button><button class="tab" data-tab="flags">Audit Flags</button><button class="tab" data-tab="summary">Vendor/PO Summary</button><button class="tab" data-tab="raw">Raw XML</button></div>
-  <section id="invoices" class="panel"><div class="bar"><div><strong id="invoiceCount">No XML parsed</strong><p class="hint">Click ▶ to expand line items for an invoice. Click a data cell to copy its value.</p></div><div class="actions"><button id="copyInvoices" class="secondary" disabled>Copy invoices</button><button id="exportInvoices" class="secondary" disabled>Export invoices CSV</button></div></div><div class="tablewrap"><table id="invoiceTable"></table></div></section>
-  <section id="lines" class="panel hidden"><div class="bar"><div><strong id="lineCount">No XML parsed</strong><p class="hint">Calculated line extension = invoice quantity × unit price.</p></div><div class="actions"><button id="copyLines" class="secondary" disabled>Copy lines</button><button id="exportLines" class="secondary" disabled>Export lines CSV</button></div></div><div class="tablewrap"><table id="lineTable"></table></div></section>
-  <section id="flags" class="panel hidden"><div class="bar"><div><strong id="flagCount">No XML parsed</strong><p class="hint">Major flags are likely audit issues; warnings may be normal depending on vendor behavior.</p></div><div class="actions"><button id="copyFlags" class="secondary" disabled>Copy flags</button><button id="exportFlags" class="secondary" disabled>Export flags CSV</button></div></div><div class="tablewrap"><table id="flagTable"></table></div></section>
-  <section id="summary" class="panel hidden"><div class="bar"><div><strong id="summaryCount">No XML parsed</strong><p class="hint">Grouped by vendor/from and customer PO.</p></div><div class="actions"><button id="copySummary" class="secondary" disabled>Copy summary</button><button id="exportSummary" class="secondary" disabled>Export summary CSV</button></div></div><div class="tablewrap"><table id="summaryTable"></table></div></section>
+  <div class="tabs">
+    <button class="tab active" data-tab="invoices">Invoices</button>
+    <button class="tab" data-tab="lines">Line Items</button>
+    <button class="tab" data-tab="flags">Audit Flags</button>
+    <button class="tab" data-tab="summary">Vendor/PO Summary</button>
+    <button class="tab" data-tab="formview">&#128196; Form View</button>
+    <button class="tab" data-tab="raw">Raw XML</button>
+  </div>
+  <section id="invoices" class="panel"><div class="bar"><div><strong id="invoiceCount">No XML parsed</strong><p class="hint">Click ▶ to expand line items. Click any data cell to copy its value.</p></div><div class="actions"><button id="copyInvoices" class="secondary" disabled>Copy invoices</button><button id="exportInvoices" class="secondary" disabled>Export CSV</button></div></div><div class="tablewrap"><table id="invoiceTable"></table></div></section>
+  <section id="lines" class="panel hidden"><div class="bar"><div><strong id="lineCount">No XML parsed</strong><p class="hint">Calculated extension = invoice quantity × unit price.</p></div><div class="actions"><button id="copyLines" class="secondary" disabled>Copy lines</button><button id="exportLines" class="secondary" disabled>Export CSV</button></div></div><div class="tablewrap"><table id="lineTable"></table></div></section>
+  <section id="flags" class="panel hidden"><div class="bar"><div><strong id="flagCount">No XML parsed</strong><p class="hint">Major flags are likely audit issues; warnings may be normal depending on vendor.</p></div><div class="actions"><button id="copyFlags" class="secondary" disabled>Copy flags</button><button id="exportFlags" class="secondary" disabled>Export CSV</button></div></div><div class="tablewrap"><table id="flagTable"></table></div></section>
+  <section id="summary" class="panel hidden"><div class="bar"><div><strong id="summaryCount">No XML parsed</strong><p class="hint">Grouped by vendor/from and customer PO.</p></div><div class="actions"><button id="copySummary" class="secondary" disabled>Copy summary</button><button id="exportSummary" class="secondary" disabled>Export CSV</button></div></div><div class="tablewrap"><table id="summaryTable"></table></div></section>
+  <section id="formview" class="panel hidden">
+    <div class="bar">
+      <div class="form-nav-bar">
+        <button id="formPrev" class="secondary" disabled>&#9664; Prev</button>
+        <strong id="formNavInfo" style="font-size:14px;min-width:120px;text-align:center">—</strong>
+        <button id="formNext" class="secondary" disabled>Next &#9654;</button>
+        <button id="printForm" class="secondary">&#128424; Print / PDF</button>
+      </div>
+      <p class="hint">Formatted view matching DMSi/Agility R810 invoice layout.</p>
+    </div>
+    <div class="edi-form-wrap" id="formBody"><p class="hint" style="padding:24px">Parse XML to view the form.</p></div>
+  </section>
   <section id="raw" class="panel hidden"><div class="bar"><strong>Raw XML</strong><div class="actions"><button id="copyRaw" class="secondary" disabled>Copy raw XML</button><button id="copyPretty" class="secondary" disabled>Copy formatted XML</button></div></div><div id="tree"></div></section>
-</main><div id="toast" class="toast">Copied</div>
+</main>
+<div id="toast" class="toast">Copied</div>
 <script>
-const $=id=>document.getElementById(id); let xmlText='', invoices=[], lines=[], flags=[], summaries=[];
-const money=n=>Number.isFinite(n)?n.toLocaleString(undefined,{style:'currency',currency:'USD'}):''; const txt=(node,path)=>node?.querySelector(path)?.textContent?.trim()||''; const num=v=>{const n=parseFloat(String(v??'').replace(/,/g,''));return Number.isFinite(n)?n:NaN}; const fmtDate=s=>/^\d{8}$/.test(s)?`${s.slice(4,6)}/${s.slice(6,8)}/${s.slice(0,4)}`:s; const esc=v=>String(v??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); const label=c=>c.replace(/([A-Z])/g,' $1').replace(/^./,m=>m.toUpperCase());
-function showError(msg){$('error').textContent=msg;$('error').classList.toggle('hidden',!msg)} function toast(msg='Copied'){const t=$('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1300)}
+const $=id=>document.getElementById(id);
+let xmlText='', invoices=[], lines=[], flags=[], summaries=[];
+let currentFormIdx=0, currentSourceName='pasted', lastSavedXml=null;
+
+const money=n=>Number.isFinite(n)?n.toLocaleString(undefined,{style:'currency',currency:'USD'}):'';
+const txt=(node,path)=>node?.querySelector(path)?.textContent?.trim()||'';
+const num=v=>{const n=parseFloat(String(v??'').replace(/,/g,''));return Number.isFinite(n)?n:NaN};
+const fmtDate=s=>/^\d{8}$/.test(s)?`${s.slice(4,6)}/${s.slice(6,8)}/${s.slice(0,4)}`:s;
+const esc=v=>String(v??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const label=c=>c.replace(/([A-Z])/g,' $1').replace(/^./,m=>m.toUpperCase());
+
+function showError(msg){$('error').textContent=msg;$('error').classList.toggle('hidden',!msg)}
+function toast(msg='Copied'){const t=$('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1600)}
 function addFlag(record,level,field,message,value){flags.push({level,record:record.row??record.invoiceRow,controlNo:record.controlNo,from:record.from,txnRefId:record.txnRefId,custOrderNo:record.custOrderNo,ship:record.shipCity||record.shipName||'',field,message,value:value??''})}
-function daysBetween(a,b){if(!/^\d{8}$/.test(a)||!/^\d{8}$/.test(b))return NaN; const da=new Date(+a.slice(0,4),+a.slice(4,6)-1,+a.slice(6,8)); const db=new Date(+b.slice(0,4),+b.slice(4,6)-1,+b.slice(6,8)); return Math.round((db-da)/86400000)}
-function parseXml(text){showError(''); xmlText=text.trim(); if(!xmlText) throw new Error('Paste XML or choose a file first.'); invoices=[]; lines=[]; flags=[]; summaries=[]; const doc=new DOMParser().parseFromString(xmlText,'application/xml'); const err=doc.querySelector('parsererror'); if(err) throw new Error('XML parse error: '+err.textContent.replace(/\s+/g,' ').slice(0,300));
-  [...doc.querySelectorAll('ECForm')].forEach((form,idx)=>{const inv=form.querySelector('Invoice'), head=inv?.querySelector('Head'); if(!inv||!head)return; const delivery=head.querySelector('DeliveryInfo'); const daddr=delivery?.querySelector(':scope > Address')||delivery?.querySelector('Address'); const rec={row:idx+1,controlNo:form.getAttribute('ControlNo')||'',formType:form.getAttribute('FormType')||'',from:form.getAttribute('From')||'',to:form.getAttribute('To')||'',orgId:inv.getAttribute('OrgID')||'',invoiceType:inv.getAttribute('Type')||'',txnRefId:txt(head,'txnRefId'),internalTxnNo:txt(head,'internalTxnNo'),custOrderNo:txt(head,'custOrderNo'),date:txt(head,'date'),shipDate:txt(head,'shipDate'),billName:txt(head,'BillingInfo > Contact > name'),shipName:txt(delivery,'name'),shipStreet:txt(daddr,'street'),shipCity:txt(daddr,'city'),shipState:txt(daddr,'stateOrProvince'),shipZip:txt(daddr,'postalCode'),terms:txt(head,'DeliveryInfo > CarrierDetail > termsDesc'),discountPercent:txt(head,'TermsOfSale > discountPercent'),discountDueDate:txt(head,'TermsOfSale > discountDueDate'),netDueDate:txt(head,'TermsOfSale > netDueDate'),discountAmt:num(txt(head,'TermsOfSale > discountAmt')),discountableAmt:num(txt(head,'Totals > discountableAmt')),totalAmt:num(txt(head,'Totals > totalAmt')),sacAmount:num(txt(head,'SAC > Amount')),commentText:[...head.querySelectorAll('comments comment')].map(x=>x.textContent.trim()).join(' | '),lineCount:0,lineSum:0,flagSummary:''};
-    const items=[...inv.querySelectorAll('Body > LineItem')]; rec.lineCount=items.length; items.forEach((li,liIdx)=>{const qRaw=txt(li,'Totals > invoiceQty')||txt(li,'PurchasedOrderQty > qty'), pRaw=txt(li,'unitPrice'), q=num(qRaw), p=num(pRaw), est=Number.isFinite(q)&&Number.isFinite(p)?+(q*p).toFixed(4):NaN; if(Number.isFinite(est))rec.lineSum+=est; const line={invoiceRow:rec.row,line:liIdx+1,controlNo:rec.controlNo,from:rec.from,txnRefId:rec.txnRefId,custOrderNo:rec.custOrderNo,date:rec.date,shipName:rec.shipName,shipCity:rec.shipCity,bndid:txt(li,'Product > bndid'),bnpid:txt(li,'Product > bnpid'),sku:txt(li,'Product > sku'),upc:txt(li,'Product > upc'),description:txt(li,'Product > shDesc'),orderedQty:txt(li,'PurchasedOrderQty > qty'),invoiceQty:q,invoiceQtyRaw:qRaw,uom:txt(li,'Totals > invoiceQtyUom'),unitPrice:p,unitPriceRaw:pRaw,estimatedExt:est,flags:''};
-      if(!qRaw)addFlag(line,'bad','invoiceQty','Missing invoice quantity',qRaw); if(Number.isFinite(q)&&q<0)addFlag(line,'warn','invoiceQty','Negative quantity / credit line',q); if(!pRaw)addFlag(line,'bad','unitPrice','Missing unit price',pRaw); if(Number.isFinite(p)&&p<0)addFlag(line,'warn','unitPrice','Negative unit price',p); if(!line.bndid&&!line.bnpid&&!line.sku&&!line.upc)addFlag(line,'warn','productId','No product identifier found',''); if(!line.description)addFlag(line,'warn','description','Missing item description',''); lines.push(line)});
-    rec.lineSum=+rec.lineSum.toFixed(4); const diff=Number.isFinite(rec.totalAmt)?+(rec.totalAmt-rec.lineSum).toFixed(4):NaN; rec.totalVsLinesDiff=diff; if(Number.isFinite(diff)&&Math.abs(diff)>0.05)addFlag(rec,'bad','totalAmt','Invoice total does not match calculated line sum',`total ${rec.totalAmt}; lines ${rec.lineSum}; diff ${diff}`); if(Number.isFinite(rec.totalAmt)&&rec.totalAmt<0)addFlag(rec,'warn','totalAmt','Negative invoice total / credit memo',rec.totalAmt); if(Number.isFinite(rec.discountableAmt)&&Number.isFinite(rec.totalAmt)&&Math.abs(rec.discountableAmt-rec.totalAmt)>0.05)addFlag(rec,'warn','discountableAmt','Discountable amount differs from total amount',`discountable ${rec.discountableAmt}; total ${rec.totalAmt}`); if(!rec.txnRefId)addFlag(rec,'bad','txnRefId','Missing invoice/reference number',''); if(!rec.custOrderNo)addFlag(rec,'warn','custOrderNo','Missing customer PO/order number',''); if(!rec.date)addFlag(rec,'bad','date','Missing invoice date',''); if(rec.date&&rec.shipDate&&/^\d{8}$/.test(rec.date)&&/^\d{8}$/.test(rec.shipDate)&&daysBetween(rec.shipDate,rec.date)>30)addFlag(rec,'warn','shipDate','Invoice date is more than 30 days after ship date',`${rec.shipDate} -> ${rec.date}`); const dd=daysBetween(rec.date,rec.discountDueDate), nd=daysBetween(rec.date,rec.netDueDate); if(Number.isFinite(dd)&&dd<0)addFlag(rec,'bad','discountDueDate','Discount due date is before invoice date',rec.discountDueDate); if(Number.isFinite(nd)&&nd<0)addFlag(rec,'bad','netDueDate','Net due date is before invoice date',rec.netDueDate); if(Number.isFinite(dd)&&Number.isFinite(nd)&&dd>nd)addFlag(rec,'bad','terms','Discount due date is after net due date',`${rec.discountDueDate} > ${rec.netDueDate}`); invoices.push(rec)});
-  annotateFlags(); buildSummaries(); populateFilters(); render(); }
-function annotateFlags(){const by={}; flags.forEach(f=>(by[f.record]??=[]).push(f)); invoices.forEach(r=>{const fs=by[r.row]||[];r.flagSummary=fs.length?`${fs.filter(f=>f.level==='bad').length} major, ${fs.filter(f=>f.level==='warn').length} warn`:'OK'}); lines.forEach(l=>{const fs=(by[l.invoiceRow]||[]).filter(f=>['invoiceQty','unitPrice','productId','description'].includes(f.field)); l.flags=fs.map(f=>f.message).join('; ')})}
-function buildSummaries(){const map={}; invoices.forEach(r=>{const k=(r.from||'')+'|'+(r.custOrderNo||''); const s=map[k]??={from:r.from,custOrderNo:r.custOrderNo,invoiceCount:0,lineCount:0,totalAmt:0,majorFlags:0,warnings:0,shipLocations:new Set(),invoices:[]}; s.invoiceCount++; s.lineCount+=r.lineCount; if(Number.isFinite(r.totalAmt))s.totalAmt+=r.totalAmt; s.majorFlags+=flags.filter(f=>f.record===r.row&&f.level==='bad').length; s.warnings+=flags.filter(f=>f.record===r.row&&f.level==='warn').length; if(r.shipCity||r.shipName)s.shipLocations.add([r.shipName,r.shipCity].filter(Boolean).join(' - ')); s.invoices.push(r.txnRefId)}); summaries=Object.values(map).map(s=>({...s,totalAmt:+s.totalAmt.toFixed(2),shipLocations:[...s.shipLocations].join('; '),invoices:s.invoices.join('; ')}))}
-function populateFilters(){const vendor=$('vendor'), ship=$('shipFilter'), oldV=vendor.value, oldS=ship.value; const vs=[...new Set(invoices.map(x=>x.from).filter(Boolean))].sort(); const ss=[...new Set(invoices.map(x=>x.shipCity||x.shipName).filter(Boolean))].sort(); vendor.innerHTML='<option value="">All vendors</option>'+vs.map(v=>`<option>${esc(v)}</option>`).join(''); ship.innerHTML='<option value="">All ship locations</option>'+ss.map(v=>`<option>${esc(v)}</option>`).join(''); vendor.value=vs.includes(oldV)?oldV:''; ship.value=ss.includes(oldS)?oldS:''}
-function passFilters(r){const q=$('search').value.toLowerCase().trim(), v=$('vendor').value, s=$('shipFilter').value, ff=$('flagFilter').value, rec=r.row??r.invoiceRow??r.record; const fs=flags.filter(f=>f.record===rec); const text=Object.values(r).join(' ').toLowerCase()+' '+fs.map(f=>Object.values(f).join(' ')).join(' ').toLowerCase(); if(v&&r.from!==v)return false; if(s&&!((r.shipCity||r.shipName||r.ship||'')===s))return false; if(q&&!text.includes(q))return false; if(ff==='flagged'&&!fs.length)return false; if(ff==='bad'&&!fs.some(f=>f.level==='bad'))return false; if(ff==='warn'&&!fs.some(f=>f.level==='warn'))return false; if(ff==='credits'&&!text.includes('-'))return false; return true}
+function daysBetween(a,b){if(!/^\d{8}$/.test(a)||!/^\d{8}$/.test(b))return NaN;const da=new Date(+a.slice(0,4),+a.slice(4,6)-1,+a.slice(6,8));const db=new Date(+b.slice(0,4),+b.slice(4,6)-1,+b.slice(6,8));return Math.round((db-da)/86400000)}
+
+function parseXml(text){
+  showError('');xmlText=text.trim();
+  if(!xmlText)throw new Error('Paste XML or choose a file first.');
+  invoices=[];lines=[];flags=[];summaries=[];
+  const doc=new DOMParser().parseFromString(xmlText,'application/xml');
+  const err=doc.querySelector('parsererror');
+  if(err)throw new Error('XML parse error: '+err.textContent.replace(/\s+/g,' ').slice(0,300));
+
+  [...doc.querySelectorAll('ECForm')].forEach((form,idx)=>{
+    const inv=form.querySelector('Invoice'),head=inv?.querySelector('Head');
+    if(!inv||!head)return;
+    const delivery=head.querySelector('DeliveryInfo');
+    const daddr=delivery?.querySelector(':scope > Address')||delivery?.querySelector('Address');
+    const rec={
+      row:idx+1,controlNo:form.getAttribute('ControlNo')||'',formType:form.getAttribute('FormType')||'',
+      from:form.getAttribute('From')||'',to:form.getAttribute('To')||'',
+      orgId:inv.getAttribute('OrgID')||'',invoiceType:inv.getAttribute('Type')||'',
+      txnRefId:txt(head,'txnRefId'),internalTxnNo:txt(head,'internalTxnNo'),
+      custOrderNo:txt(head,'custOrderNo'),date:txt(head,'date'),shipDate:txt(head,'shipDate'),
+      billName:txt(head,'BillingInfo > Contact > name'),
+      billStreet:txt(head,'BillingInfo > Contact > Address > street'),
+      billCity:txt(head,'BillingInfo > Contact > Address > city'),
+      billState:txt(head,'BillingInfo > Contact > Address > stateOrProvince'),
+      billZip:txt(head,'BillingInfo > Contact > Address > postalCode'),
+      shipName:txt(delivery,'name'),
+      shipStreet:txt(daddr,'street'),shipCity:txt(daddr,'city'),
+      shipState:txt(daddr,'stateOrProvince'),shipZip:txt(daddr,'postalCode'),
+      terms:txt(head,'DeliveryInfo > CarrierDetail > termsDesc'),
+      discountPercent:txt(head,'TermsOfSale > discountPercent'),
+      discountDueDate:txt(head,'TermsOfSale > discountDueDate'),
+      netDueDate:txt(head,'TermsOfSale > netDueDate'),
+      discountAmt:num(txt(head,'TermsOfSale > discountAmt')),
+      discountableAmt:num(txt(head,'Totals > discountableAmt')),
+      totalAmt:num(txt(head,'Totals > totalAmt')),
+      sacIndicator:txt(head,'SAC > Indicator'),
+      sacChargeCode:txt(head,'SAC > ChargeCode')||txt(head,'SAC > Qualifier'),
+      sacAmount:num(txt(head,'SAC > Amount')),
+      commentText:[...head.querySelectorAll('comments comment')].map(x=>x.textContent.trim()).join(' | '),
+      lineCount:0,lineSum:0,flagSummary:''
+    };
+
+    const items=[...inv.querySelectorAll('Body > LineItem')];
+    rec.lineCount=items.length;
+    items.forEach((li,liIdx)=>{
+      const qRaw=txt(li,'Totals > invoiceQty')||txt(li,'PurchasedOrderQty > qty');
+      const pRaw=txt(li,'unitPrice');
+      const q=num(qRaw),p=num(pRaw);
+      const est=Number.isFinite(q)&&Number.isFinite(p)?+(q*p).toFixed(4):NaN;
+      if(Number.isFinite(est))rec.lineSum+=est;
+      const line={
+        invoiceRow:rec.row,line:liIdx+1,controlNo:rec.controlNo,from:rec.from,
+        txnRefId:rec.txnRefId,custOrderNo:txt(li,'DeliveryInfo > custOrderNo')||rec.custOrderNo,
+        date:rec.date,shipName:rec.shipName,shipCity:rec.shipCity,
+        bndid:txt(li,'Product > bndid'),bnpid:txt(li,'Product > bnpid'),
+        sku:txt(li,'Product > sku'),upc:txt(li,'Product > upc'),
+        description:txt(li,'Product > shDesc'),
+        orderedQty:txt(li,'PurchasedOrderQty > qty'),
+        invoiceQty:q,invoiceQtyRaw:qRaw,
+        uom:txt(li,'Totals > invoiceQtyUom'),
+        unitPrice:p,unitPriceRaw:pRaw,estimatedExt:est,
+        sacIndicator:txt(li,'SAC > Indicator'),
+        sacChargeCode:txt(li,'SAC > ChargeCode')||txt(li,'SAC > Qualifier'),
+        sacAmount:num(txt(li,'SAC > Amount')),
+        flags:''
+      };
+      if(!qRaw)addFlag(line,'bad','invoiceQty','Missing invoice quantity',qRaw);
+      if(Number.isFinite(q)&&q<0)addFlag(line,'warn','invoiceQty','Negative quantity / credit line',q);
+      if(!pRaw)addFlag(line,'bad','unitPrice','Missing unit price',pRaw);
+      if(Number.isFinite(p)&&p<0)addFlag(line,'warn','unitPrice','Negative unit price',p);
+      if(!line.bndid&&!line.bnpid&&!line.sku&&!line.upc)addFlag(line,'warn','productId','No product identifier found','');
+      if(!line.description)addFlag(line,'warn','description','Missing item description','');
+      lines.push(line);
+    });
+
+    rec.lineSum=+rec.lineSum.toFixed(4);
+    const diff=Number.isFinite(rec.totalAmt)?+(rec.totalAmt-rec.lineSum).toFixed(4):NaN;
+    rec.totalVsLinesDiff=diff;
+    if(Number.isFinite(diff)&&Math.abs(diff)>0.05)addFlag(rec,'bad','totalAmt','Invoice total does not match calculated line sum',`total ${rec.totalAmt}; lines ${rec.lineSum}; diff ${diff}`);
+    if(Number.isFinite(rec.totalAmt)&&rec.totalAmt<0)addFlag(rec,'warn','totalAmt','Negative invoice total / credit memo',rec.totalAmt);
+    if(Number.isFinite(rec.discountableAmt)&&Number.isFinite(rec.totalAmt)&&Math.abs(rec.discountableAmt-rec.totalAmt)>0.05)addFlag(rec,'warn','discountableAmt','Discountable amount differs from total amount',`discountable ${rec.discountableAmt}; total ${rec.totalAmt}`);
+    if(!rec.txnRefId)addFlag(rec,'bad','txnRefId','Missing invoice/reference number','');
+    if(!rec.custOrderNo)addFlag(rec,'warn','custOrderNo','Missing customer PO/order number','');
+    if(!rec.date)addFlag(rec,'bad','date','Missing invoice date','');
+    if(rec.date&&rec.shipDate&&/^\d{8}$/.test(rec.date)&&/^\d{8}$/.test(rec.shipDate)&&daysBetween(rec.shipDate,rec.date)>30)addFlag(rec,'warn','shipDate','Invoice date is more than 30 days after ship date',`${rec.shipDate} -> ${rec.date}`);
+    const dd=daysBetween(rec.date,rec.discountDueDate),nd=daysBetween(rec.date,rec.netDueDate);
+    if(Number.isFinite(dd)&&dd<0)addFlag(rec,'bad','discountDueDate','Discount due date is before invoice date',rec.discountDueDate);
+    if(Number.isFinite(nd)&&nd<0)addFlag(rec,'bad','netDueDate','Net due date is before invoice date',rec.netDueDate);
+    if(Number.isFinite(dd)&&Number.isFinite(nd)&&dd>nd)addFlag(rec,'bad','terms','Discount due date is after net due date',`${rec.discountDueDate} > ${rec.netDueDate}`);
+    invoices.push(rec);
+  });
+
+  annotateFlags();buildSummaries();populateFilters();
+  currentFormIdx=0;
+  render();
+  saveTransmission(currentSourceName);
+}
+
+function annotateFlags(){
+  const by={};flags.forEach(f=>(by[f.record]??=[]).push(f));
+  invoices.forEach(r=>{const fs=by[r.row]||[];r.flagSummary=fs.length?`${fs.filter(f=>f.level==='bad').length} major, ${fs.filter(f=>f.level==='warn').length} warn`:'OK'});
+  lines.forEach(l=>{const fs=(by[l.invoiceRow]||[]).filter(f=>['invoiceQty','unitPrice','productId','description'].includes(f.field));l.flags=fs.map(f=>f.message).join('; ')});
+}
+function buildSummaries(){
+  const map={};
+  invoices.forEach(r=>{
+    const k=(r.from||'')+'|'+(r.custOrderNo||'');
+    const s=map[k]??={from:r.from,custOrderNo:r.custOrderNo,invoiceCount:0,lineCount:0,totalAmt:0,majorFlags:0,warnings:0,shipLocations:new Set(),invoices:[]};
+    s.invoiceCount++;s.lineCount+=r.lineCount;
+    if(Number.isFinite(r.totalAmt))s.totalAmt+=r.totalAmt;
+    s.majorFlags+=flags.filter(f=>f.record===r.row&&f.level==='bad').length;
+    s.warnings+=flags.filter(f=>f.record===r.row&&f.level==='warn').length;
+    if(r.shipCity||r.shipName)s.shipLocations.add([r.shipName,r.shipCity].filter(Boolean).join(' - '));
+    s.invoices.push(r.txnRefId);
+  });
+  summaries=Object.values(map).map(s=>({...s,totalAmt:+s.totalAmt.toFixed(2),shipLocations:[...s.shipLocations].join('; '),invoices:s.invoices.join('; ')}));
+}
+function populateFilters(){
+  const vendor=$('vendor'),ship=$('shipFilter'),oldV=vendor.value,oldS=ship.value;
+  const vs=[...new Set(invoices.map(x=>x.from).filter(Boolean))].sort();
+  const ss=[...new Set(invoices.map(x=>x.shipCity||x.shipName).filter(Boolean))].sort();
+  vendor.innerHTML='<option value="">All vendors</option>'+vs.map(v=>`<option>${esc(v)}</option>`).join('');
+  ship.innerHTML='<option value="">All ship locations</option>'+ss.map(v=>`<option>${esc(v)}</option>`).join('');
+  vendor.value=vs.includes(oldV)?oldV:'';ship.value=ss.includes(oldS)?oldS:'';
+}
+function passFilters(r){
+  const q=$('search').value.toLowerCase().trim(),v=$('vendor').value,s=$('shipFilter').value,ff=$('flagFilter').value;
+  const rec=r.row??r.invoiceRow??r.record;
+  const fs=flags.filter(f=>f.record===rec);
+  const text=Object.values(r).join(' ').toLowerCase()+' '+fs.map(f=>Object.values(f).join(' ')).join(' ').toLowerCase();
+  if(v&&r.from!==v)return false;
+  if(s&&!((r.shipCity||r.shipName||r.ship||'')===s))return false;
+  if(q&&!text.includes(q))return false;
+  if(ff==='flagged'&&!fs.length)return false;
+  if(ff==='bad'&&!fs.some(f=>f.level==='bad'))return false;
+  if(ff==='warn'&&!fs.some(f=>f.level==='warn'))return false;
+  if(ff==='credits'&&!text.includes('-'))return false;
+  return true;
+}
 function filterRows(rows){return rows.filter(passFilters)}
-function render(){renderStats(); renderInvoices(); renderLines(); renderFlags(); renderSummary(); renderRaw(); const has=!!invoices.length; ['copyVisible','copyInvoices','exportInvoices','copyLines','exportLines','copyFlags','exportFlags','copySummary','exportSummary'].forEach(id=>$(id).disabled=!has); $('copyRaw').disabled=!xmlText; $('copyPretty').disabled=!xmlText}
-function renderStats(){const inv=filterRows(invoices), ln=filterRows(lines), total=inv.reduce((s,r)=>s+(Number.isFinite(r.totalAmt)?r.totalAmt:0),0), bad=flags.filter(f=>f.level==='bad').length,warn=flags.filter(f=>f.level==='warn').length,credits=inv.filter(r=>Number.isFinite(r.totalAmt)&&r.totalAmt<0).length; $('stats').innerHTML=`<div class="stat"><div class="v">${inv.length}</div><div class="k">Invoices</div></div><div class="stat"><div class="v">${ln.length}</div><div class="k">Line items</div></div><div class="stat"><div class="v">${money(total)}</div><div class="k">Visible total</div></div><div class="stat bad"><div class="v">${bad}</div><div class="k">Major flags</div></div><div class="stat warn"><div class="v">${warn}</div><div class="k">Warnings</div></div><div class="stat warn"><div class="v">${credits}</div><div class="k">Credits</div></div><div class="stat"><div class="v">${[...new Set(inv.map(r=>r.from).filter(Boolean))].length}</div><div class="k">Vendors</div></div>`}
+
+function render(){
+  renderStats();renderInvoices();renderLines();renderFlags();renderSummary();renderRaw();
+  if(!$('formview').classList.contains('hidden'))renderFormView();
+  const has=!!invoices.length;
+  ['copyVisible','copyInvoices','exportInvoices','copyLines','exportLines','copyFlags','exportFlags','copySummary','exportSummary'].forEach(id=>$(id).disabled=!has);
+  $('copyRaw').disabled=!xmlText;$('copyPretty').disabled=!xmlText;
+  $('formPrev').disabled=currentFormIdx<=0;
+  $('formNext').disabled=currentFormIdx>=invoices.length-1;
+}
+
+function renderStats(){
+  const inv=filterRows(invoices),ln=filterRows(lines);
+  const total=inv.reduce((s,r)=>s+(Number.isFinite(r.totalAmt)?r.totalAmt:0),0);
+  const bad=flags.filter(f=>f.level==='bad').length,warn=flags.filter(f=>f.level==='warn').length;
+  const credits=inv.filter(r=>Number.isFinite(r.totalAmt)&&r.totalAmt<0).length;
+  $('stats').innerHTML=`<div class="stat"><div class="v">${inv.length}</div><div class="k">Invoices</div></div><div class="stat"><div class="v">${ln.length}</div><div class="k">Line items</div></div><div class="stat"><div class="v">${money(total)}</div><div class="k">Visible total</div></div><div class="stat bad"><div class="v">${bad}</div><div class="k">Major flags</div></div><div class="stat warn"><div class="v">${warn}</div><div class="k">Warnings</div></div><div class="stat warn"><div class="v">${credits}</div><div class="k">Credits</div></div><div class="stat"><div class="v">${[...new Set(inv.map(r=>r.from).filter(Boolean))].length}</div><div class="k">Vendors</div></div>`;
+}
 
 function renderInvoices(){
   const rows=filterRows(invoices);
@@ -75,7 +264,7 @@ function renderInvoices(){
   const cols=['flagSummary','row','controlNo','from','to','txnRefId','custOrderNo','date','shipDate','shipName','shipCity','totalAmt','lineSum','totalVsLinesDiff','discountableAmt','discountAmt','terms','discountDueDate','netDueDate','lineCount','commentText'];
   const fmt={date:fmtDate,shipDate:fmtDate,totalAmt:money,lineSum:money,totalVsLinesDiff:money,discountableAmt:money,discountAmt:money,discountDueDate:fmtDate,netDueDate:fmtDate};
   const el=$('invoiceTable');
-  el.innerHTML='<thead><tr><th style="width:36px;text-align:center" title="Expand line items"></th>'+cols.map(c=>`<th>${label(c)}</th>`).join('')+'</tr></thead><tbody>'+
+  el.innerHTML='<thead><tr><th style="width:36px;text-align:center"></th>'+cols.map(c=>`<th>${label(c)}</th>`).join('')+'</tr></thead><tbody>'+
     rows.map(r=>{
       const cells=cols.map(c=>{const raw=r[c],val=fmt[c]?fmt[c](raw):raw,cls=[(c.includes('Amt')||c.includes('Price')||c==='lineSum'||c==='totalVsLinesDiff')?'money':'',Number(raw)<0?'negative':'',flagClass(r,c),'copyable'].filter(Boolean).join(' ');return`<td class="${cls}" data-copy="${esc(raw)}" title="Click to copy">${esc(val)}</td>`}).join('');
       return`<tr class="inv-row"><td class="expand-btn" data-row="${r.row}" title="Expand ${r.lineCount} line item${r.lineCount!==1?'s':''}">&#9654;</td>${cells}</tr><tr class="detail-row hidden" id="inv-detail-${r.row}"><td colspan="${cols.length+1}"><div class="detail-inner" id="inv-detail-inner-${r.row}"></div></td></tr>`;
@@ -88,47 +277,254 @@ function renderInvoices(){
       const inner=document.getElementById(`inv-detail-inner-${invRow}`);
       const isOpen=!detailTr.classList.contains('hidden');
       if(isOpen){detailTr.classList.add('hidden');btn.innerHTML='&#9654;';return;}
-      // build detail content
-      const invLines=lines.filter(l=>l.invoiceRow===invRow);
       const inv=invoices.find(i=>i.row===invRow);
+      const invLines=lines.filter(l=>l.invoiceRow===invRow);
+      const invFlags=flags.filter(f=>f.record===invRow);
       const lineCols=['line','bndid','bnpid','sku','upc','description','orderedQty','invoiceQty','uom','unitPrice','estimatedExt'];
       const lineFmt={unitPrice:money,estimatedExt:money};
-      const invFlags=flags.filter(f=>f.record===invRow);
-      const flagHtml=invFlags.length?`<span style="margin-left:12px;font-size:12px;font-weight:normal;color:var(--muted)">${invFlags.filter(f=>f.level==='bad').length} major flag${invFlags.filter(f=>f.level==='bad').length!==1?'s':''}, ${invFlags.filter(f=>f.level==='warn').length} warning${invFlags.filter(f=>f.level==='warn').length!==1?'s':''}</span>`:'';
+      const flagHtml=invFlags.length?`<span style="margin-left:12px;font-size:12px;font-weight:normal;color:var(--muted)">${invFlags.filter(f=>f.level==='bad').length} major, ${invFlags.filter(f=>f.level==='warn').length} warn</span>`:'';
       inner.innerHTML=`<strong>Invoice ${esc(inv?.txnRefId||'#'+invRow)} &mdash; ${invLines.length} Line Item${invLines.length!==1?'s':''}${flagHtml}</strong>`+
         (invLines.length
-          ?`<div style="overflow:auto;max-height:340px;border:1px solid var(--line);border-radius:8px;margin-top:6px"><table class="detail-table"><thead><tr>${lineCols.map(c=>`<th>${label(c)}</th>`).join('')}</tr></thead><tbody>`+
+          ?`<div style="overflow:auto;max-height:360px;border:1px solid var(--line);border-radius:8px;margin-top:6px"><table class="detail-table"><thead><tr>${lineCols.map(c=>`<th>${label(c)}</th>`).join('')}</tr></thead><tbody>`+
             invLines.map(l=>{
-              const lineFlagFields=flags.filter(f=>f.record===invRow&&['invoiceQty','unitPrice','productId','description'].some(fld=>f.field===fld));
-              return'<tr>'+lineCols.map(c=>{
-                const raw=l[c],val=lineFmt[c]?lineFmt[c](raw):raw;
-                const hasFlag=lineFlagFields.some(f=>f.field===c);
-                const flagCls=hasFlag?(lineFlagFields.find(f=>f.field===c)?.level==='bad'?'flag-bad':'flag-warn'):'';
-                return`<td class="${[(c.includes('Price')||c==='estimatedExt')?'money':'',Number(raw)<0?'negative':'',flagCls].filter(Boolean).join(' ')}">${esc(val)}</td>`;
-              }).join('')+'</tr>';
+              const lf=flags.filter(f=>f.record===invRow&&['invoiceQty','unitPrice','productId','description'].some(x=>f.field===x));
+              return'<tr>'+lineCols.map(c=>{const raw=l[c],val=lineFmt[c]?lineFmt[c](raw):raw,hf=lf.find(f=>f.field===c),fcls=hf?(hf.level==='bad'?'flag-bad':'flag-warn'):'';return`<td class="${[(c.includes('Price')||c==='estimatedExt')?'money':'',Number(raw)<0?'negative':'',fcls].filter(Boolean).join(' ')}">${esc(val)}</td>`}).join('')+'</tr>';
             }).join('')+
             `</tbody></table></div><div style="text-align:right;font-size:12px;color:var(--muted);margin-top:6px">Calculated line total: <strong style="color:var(--ink)">${money(invLines.reduce((s,l)=>s+(Number.isFinite(l.estimatedExt)?l.estimatedExt:0),0))}</strong></div>`
-          :`<p class="hint" style="margin:6px 0">No line items found for this invoice.</p>`);
-      detailTr.classList.remove('hidden');
-      btn.innerHTML='&#9660;';
+          :`<p class="hint" style="margin:6px 0">No line items found.</p>`);
+      detailTr.classList.remove('hidden');btn.innerHTML='&#9660;';
     };
   });
   el.querySelectorAll('td.copyable').forEach(td=>td.onclick=()=>{if(String(window.getSelection()).length)return;navigator.clipboard?.writeText(td.dataset.copy).then(()=>toast('Copied: '+td.dataset.copy));});
 }
 
-function renderLines(){const rows=filterRows(lines); $('lineCount').textContent=`${rows.length} line items`; table($('lineTable'),['flags','invoiceRow','line','from','txnRefId','custOrderNo','date','shipName','shipCity','bndid','bnpid','sku','upc','description','orderedQty','invoiceQty','uom','unitPrice','estimatedExt'],rows,{date:fmtDate,unitPrice:money,estimatedExt:money},flagClass)}
-function renderFlags(){const rows=flags.filter(passFilters); $('flagCount').textContent=`${rows.length} audit flags`; table($('flagTable'),['level','record','controlNo','from','txnRefId','custOrderNo','ship','field','message','value'],rows,{},r=>r.level==='bad'?'flag-bad':'flag-warn')}
-function renderSummary(){const rows=summaries.filter(passFilters); $('summaryCount').textContent=`${rows.length} vendor/PO groups`; table($('summaryTable'),['from','custOrderNo','invoiceCount','lineCount','totalAmt','majorFlags','warnings','shipLocations','invoices'],rows,{totalAmt:money},(r,c)=>c==='majorFlags'&&r.majorFlags?'flag-bad':c==='warnings'&&r.warnings?'flag-warn':'')}
-function flagClass(r,c){const rec=r.row??r.invoiceRow, fs=flags.filter(f=>f.record===rec); if(['flagSummary','flags'].includes(c)&&fs.length)return fs.some(f=>f.level==='bad')?'flag-bad':'flag-warn'; if(fs.some(f=>f.field===c&&f.level==='bad'))return 'flag-bad'; if(fs.some(f=>f.field===c&&f.level==='warn'))return 'flag-warn'; if(c==='totalVsLinesDiff'&&Number.isFinite(r[c])&&Math.abs(r[c])<=0.05)return 'flag-ok'; return ''}
-function table(el,cols,rows,format={},clsFn=()=>''){el.innerHTML='<thead><tr>'+cols.map(c=>`<th>${label(c)}</th>`).join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+cols.map(c=>{const raw=r[c], val=format[c]?format[c](raw):raw, cls=[(c.includes('Amt')||c.includes('Price')||c==='estimatedExt'||c==='lineSum'||c==='totalVsLinesDiff')?'money':'',Number(raw)<0?'negative':'',clsFn(r,c),'copyable'].filter(Boolean).join(' ');return `<td class="${cls}" data-copy="${esc(raw)}" title="Click to copy">${esc(val)}</td>`}).join('')+'</tr>').join('')+'</tbody>'; el.querySelectorAll('td.copyable').forEach(td=>td.onclick=()=>{if(String(window.getSelection()).length)return; navigator.clipboard?.writeText(td.dataset.copy).then(()=>toast('Copied: '+td.dataset.copy));});}
+function renderLines(){const rows=filterRows(lines);$('lineCount').textContent=`${rows.length} line items`;table($('lineTable'),['flags','invoiceRow','line','from','txnRefId','custOrderNo','date','shipName','shipCity','bndid','bnpid','sku','upc','description','orderedQty','invoiceQty','uom','unitPrice','estimatedExt'],rows,{date:fmtDate,unitPrice:money,estimatedExt:money},flagClass)}
+function renderFlags(){const rows=flags.filter(passFilters);$('flagCount').textContent=`${rows.length} audit flags`;table($('flagTable'),['level','record','controlNo','from','txnRefId','custOrderNo','ship','field','message','value'],rows,{},r=>r.level==='bad'?'flag-bad':'flag-warn')}
+function renderSummary(){const rows=summaries.filter(passFilters);$('summaryCount').textContent=`${rows.length} vendor/PO groups`;table($('summaryTable'),['from','custOrderNo','invoiceCount','lineCount','totalAmt','majorFlags','warnings','shipLocations','invoices'],rows,{totalAmt:money},(r,c)=>c==='majorFlags'&&r.majorFlags?'flag-bad':c==='warnings'&&r.warnings?'flag-warn':'')}
+function flagClass(r,c){const rec=r.row??r.invoiceRow,fs=flags.filter(f=>f.record===rec);if(['flagSummary','flags'].includes(c)&&fs.length)return fs.some(f=>f.level==='bad')?'flag-bad':'flag-warn';if(fs.some(f=>f.field===c&&f.level==='bad'))return'flag-bad';if(fs.some(f=>f.field===c&&f.level==='warn'))return'flag-warn';if(c==='totalVsLinesDiff'&&Number.isFinite(r[c])&&Math.abs(r[c])<=0.05)return'flag-ok';return''}
+function table(el,cols,rows,format={},clsFn=()=>''){el.innerHTML='<thead><tr>'+cols.map(c=>`<th>${label(c)}</th>`).join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+cols.map(c=>{const raw=r[c],val=format[c]?format[c](raw):raw,cls=[(c.includes('Amt')||c.includes('Price')||c==='estimatedExt'||c==='lineSum'||c==='totalVsLinesDiff')?'money':'',Number(raw)<0?'negative':'',clsFn(r,c),'copyable'].filter(Boolean).join(' ');return`<td class="${cls}" data-copy="${esc(raw)}" title="Click to copy">${esc(val)}</td>`}).join('')+'</tr>').join('')+'</tbody>';el.querySelectorAll('td.copyable').forEach(td=>td.onclick=()=>{if(String(window.getSelection()).length)return;navigator.clipboard?.writeText(td.dataset.copy).then(()=>toast('Copied: '+td.dataset.copy));});}
 function renderRaw(){$('tree').innerHTML=xmlText?`<div class="pre">${esc(prettyXml(xmlText))}</div>`:'<p class="hint">Paste or load XML to view formatted raw XML.</p>'}
-function prettyXml(xml){try{const P=new DOMParser().parseFromString(xml,'application/xml'); const S=new XMLSerializer().serializeToString(P); let out='',pad=0; S.replace(/>\s*</g,'><').split(/(?=<)/g).forEach(n=>{if(/^<\//.test(n))pad--; out+='  '.repeat(Math.max(pad,0))+n+'\n'; if(/^<[^!?/][^>]*[^/]?>$/.test(n))pad++}); return out}catch{return xml}}
-function rowsToTsv(rows){if(!rows.length)return''; const cols=Object.keys(rows[0]).filter(c=>!(rows[0][c] instanceof Set)); return [cols.join('\t'),...rows.map(r=>cols.map(c=>String(r[c]??'').replace(/\t/g,' ').replace(/\r?\n/g,' ')).join('\t'))].join('\n')} function exportCsv(rows,name){if(!rows.length)return; const cols=Object.keys(rows[0]).filter(c=>!(rows[0][c] instanceof Set)); const csv=[cols.join(','),...rows.map(r=>cols.map(c=>'"'+String(r[c]??'').replace(/"/g,'""')+'"').join(','))].join('\n'); const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'})); a.download=name; a.click(); URL.revokeObjectURL(a.href)} function copyRows(rows){navigator.clipboard.writeText(rowsToTsv(rows)).then(()=>toast('Copied rows'))}
-function activeRows(){const tab=document.querySelector('.tab.active').dataset.tab; return tab==='invoices'?filterRows(invoices):tab==='lines'?filterRows(lines):tab==='flags'?flags.filter(passFilters):tab==='summary'?summaries.filter(passFilters):[{rawXml:xmlText}]}
-$('parseBtn').onclick=()=>{try{parseXml($('xmlInput').value)}catch(e){showError(e.message)}}; $('clearBtn').onclick=()=>{$('xmlInput').value='';showError('')}; $('loadSample').onclick=async()=>{try{const r=await fetch('sample.xml'); if(!r.ok)throw new Error('sample.xml not found. Paste XML or choose a file instead.'); const t=await r.text(); $('xmlInput').value=t; parseXml(t)}catch(e){showError(e.message)}}; $('file').addEventListener('change',e=>{const f=e.target.files[0]; if(!f)return; const r=new FileReader(); r.onload=()=>{$('xmlInput').value=r.result; try{parseXml(r.result)}catch(e){showError(e.message)}}; r.readAsText(f)});
-['dragenter','dragover'].forEach(ev=>$('drop').addEventListener(ev,e=>{e.preventDefault();$('drop').style.background='#eef6ff'})); ['dragleave','drop'].forEach(ev=>$('drop').addEventListener(ev,e=>{e.preventDefault();$('drop').style.background='#f8fafc'})); $('drop').addEventListener('drop',e=>{const f=e.dataTransfer.files[0]; if(!f)return; const r=new FileReader(); r.onload=()=>{$('xmlInput').value=r.result; try{parseXml(r.result)}catch(err){showError(err.message)}}; r.readAsText(f)});
-['search','vendor','shipFilter','flagFilter'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',render)); $('copyVisible').onclick=()=>copyRows(activeRows()); $('copyInvoices').onclick=()=>copyRows(filterRows(invoices)); $('copyLines').onclick=()=>copyRows(filterRows(lines)); $('copyFlags').onclick=()=>copyRows(flags.filter(passFilters)); $('copySummary').onclick=()=>copyRows(summaries.filter(passFilters)); $('exportInvoices').onclick=()=>exportCsv(filterRows(invoices),'lbm-edi-invoices.csv'); $('exportLines').onclick=()=>exportCsv(filterRows(lines),'lbm-edi-line-items.csv'); $('exportFlags').onclick=()=>exportCsv(flags.filter(passFilters),'lbm-edi-audit-flags.csv'); $('exportSummary').onclick=()=>exportCsv(summaries.filter(passFilters),'lbm-edi-summary.csv'); $('copyRaw').onclick=()=>navigator.clipboard.writeText(xmlText).then(()=>toast('Copied raw XML')); $('copyPretty').onclick=()=>navigator.clipboard.writeText(prettyXml(xmlText)).then(()=>toast('Copied formatted XML'));
-document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active')); b.classList.add('active'); ['invoices','lines','flags','summary','raw'].forEach(id=>$(id).classList.toggle('hidden',id!==b.dataset.tab))}); render();
+function prettyXml(xml){try{const P=new DOMParser().parseFromString(xml,'application/xml');const S=new XMLSerializer().serializeToString(P);let out='',pad=0;S.replace(/>\s*</g,'><').split(/(?=<)/g).forEach(n=>{if(/^<\//.test(n))pad--;out+='  '.repeat(Math.max(pad,0))+n+'\n';if(/^<[^!?/][^>]*[^/]?>$/.test(n))pad++});return out}catch{return xml}}
+
+// ── Form View ──────────────────────────────────────────────────────────────
+function renderFormView(){
+  const r=invoices[currentFormIdx];
+  $('formPrev').disabled=currentFormIdx<=0;
+  $('formNext').disabled=currentFormIdx>=invoices.length-1;
+  $('formNavInfo').textContent=invoices.length?`Invoice ${currentFormIdx+1} of ${invoices.length}`:'—';
+  if(!r){$('formBody').innerHTML='<p class="hint" style="padding:24px">Parse XML to view the form.</p>';return;}
+  const invLines=lines.filter(l=>l.invoiceRow===r.row);
+  const invCols=[
+    ['Control #',r.controlNo],['Mailbox',r.from],['Org ID',r.orgId],['Type',r.invoiceType],
+    ['Date',fmtDate(r.date)],['Ship Date',fmtDate(r.shipDate)],['Invoice #',r.txnRefId],
+    ['PO #',r.custOrderNo],['A/P Recon ID',r.internalTxnNo],
+    ['Invoice Amt',money(r.totalAmt)],['Discountable Amt',money(r.discountableAmt)],
+    ['Disc Amt',money(r.discountAmt)],['Disc %',r.discountPercent],
+    ['Disc Date',fmtDate(r.discountDueDate)],['Due Date',fmtDate(r.netDueDate)],
+    ['Terms Desc',r.terms]
+  ];
+  const hasSAC=r.sacAmount||r.sacChargeCode||r.sacIndicator;
+  const processDate=new Date().toLocaleDateString('en-US');
+  $('formBody').innerHTML=`<table class="edi-form">
+  <tr class="ef-top"><td colspan="16" style="padding:5px 10px;font-size:12px">
+    File ID: &nbsp;&nbsp; <span>Processing Date:</span> <b>${esc(processDate)}</b> &nbsp;&nbsp;
+    <span>Source:</span> <b>${esc(r.from)}</b> &nbsp;&nbsp;
+    <span>Processing Status:</span>
+  </td></tr>
+  <tr class="ef-ver"><td colspan="16" style="padding:3px 10px">
+    ${esc(r.formType)} Version: 050100 &nbsp;&nbsp; OrgID: ${esc(r.orgId)} &nbsp;&nbsp; Control #: ${esc(r.controlNo)}
+  </td></tr>
+  <tr class="ef-invhdr">${invCols.map(([h])=>`<td>${esc(h)}</td>`).join('')}</tr>
+  <tr class="ef-invdata">${invCols.map(([,v])=>`<td>${esc(v??'')}</td>`).join('')}</tr>
+  <tr class="ef-separator"><td colspan="16"></td></tr>
+  <tr class="ef-addrhdr">
+    <td colspan="2">Type</td><td colspan="3">Name</td><td colspan="4">Address 1</td>
+    <td colspan="2">City</td><td>State</td><td>Zip</td><td colspan="3">Country</td>
+  </tr>
+  <tr class="ef-addrdata">
+    <td colspan="2">Billing</td><td colspan="3">${esc(r.billName)}</td><td colspan="4">${esc(r.billStreet)}</td>
+    <td colspan="2">${esc(r.billCity)}</td><td>${esc(r.billState)}</td><td>${esc(r.billZip)}</td><td colspan="3"></td>
+  </tr>
+  <tr class="ef-addrdata">
+    <td colspan="2">Delivery</td><td colspan="3">${esc(r.shipName)}</td><td colspan="4">${esc(r.shipStreet)}</td>
+    <td colspan="2">${esc(r.shipCity)}</td><td>${esc(r.shipState)}</td><td>${esc(r.shipZip)}</td><td colspan="3"></td>
+  </tr>
+  ${r.commentText?`<tr class="ef-cmt">
+    <td colspan="2" class="lbl">Comment:</td>
+    <td colspan="14">${esc(r.commentText)}</td>
+  </tr>`:''}
+  <tr class="ef-separator"><td colspan="16"></td></tr>
+  ${hasSAC?`
+  <tr class="ef-sachdr">
+    <td colspan="2" style="font-weight:700">SAC Segment:</td><td>Indicator</td>
+    <td colspan="3">Charge Code</td><td colspan="5">Description</td><td colspan="5">Amount</td>
+  </tr>
+  <tr class="ef-sacdata">
+    <td colspan="2"></td><td>${esc(r.sacIndicator)}</td>
+    <td colspan="3">${esc(r.sacChargeCode)}</td><td colspan="5"></td>
+    <td colspan="5">${Number.isFinite(r.sacAmount)?r.sacAmount.toFixed(2):''}</td>
+  </tr>`:''}
+  <tr class="ef-separator"><td colspan="16"></td></tr>
+  <tr class="ef-linehdr">
+    <td colspan="3">Item</td><td colspan="2">Supp Part #</td><td>UPC</td>
+    <td colspan="4">Description</td><td colspan="2">PO #</td><td>UOM</td>
+    <td class="ef-r">Order Qty</td><td class="ef-r">Invoice Qty</td><td class="ef-r">Cost</td>
+  </tr>
+  ${invLines.map(l=>{
+    const hasSac=l.sacIndicator||Number.isFinite(l.sacAmount);
+    return`<tr class="ef-linedata">
+      <td colspan="3">${esc(l.bndid||l.bnpid||l.sku||'')}</td>
+      <td colspan="2">${esc(l.bnpid||l.sku||'')}</td>
+      <td>${esc(l.upc)}</td>
+      <td colspan="4">${esc(l.description)}</td>
+      <td colspan="2">${esc(l.custOrderNo)}</td>
+      <td>${esc(l.uom)}</td>
+      <td class="ef-r">${esc(l.orderedQty)}</td>
+      <td class="ef-r">${Number.isFinite(l.invoiceQty)?l.invoiceQty:''}</td>
+      <td class="ef-r">${Number.isFinite(l.unitPrice)?l.unitPrice.toFixed(3):''}</td>
+    </tr>
+    ${hasSac?`
+    <tr class="ef-linesachdr">
+      <td colspan="2" style="padding-left:14px">SAC Segment:</td><td>Indicator</td>
+      <td colspan="2">Charge Code</td><td colspan="5">Description</td><td colspan="6">Amount</td>
+    </tr>
+    <tr class="ef-linesacdata">
+      <td colspan="2" style="padding-left:14px"></td>
+      <td>${esc(l.sacIndicator)}</td>
+      <td colspan="2">${esc(l.sacChargeCode)}</td>
+      <td colspan="5"></td>
+      <td colspan="6">${Number.isFinite(l.sacAmount)?l.sacAmount.toFixed(2):'0'}</td>
+    </tr>`:''}`;
+  }).join('')}
+  </table>`;
+}
+
+// ── Neon DB: save / load history ───────────────────────────────────────────
+function autoName(){
+  const vendor=invoices[0]?.from||'Unknown';
+  const d=invoices[0]?.date||'';
+  return`${vendor} · ${d?fmtDate(d):new Date().toLocaleDateString()} · ${invoices.length} inv`;
+}
+async function saveTransmission(sourceName){
+  if(!xmlText||!invoices.length||xmlText===lastSavedXml)return;
+  lastSavedXml=xmlText;
+  try{
+    const total=invoices.reduce((s,r)=>s+(Number.isFinite(r.totalAmt)?r.totalAmt:0),0);
+    const vendors=[...new Set(invoices.map(r=>r.from).filter(Boolean))].join(', ');
+    const formTypes=[...new Set(invoices.map(r=>r.formType).filter(Boolean))].join(', ');
+    const res=await fetch('/api/transmissions',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sourceName:sourceName||autoName(),formType:formTypes,vendors,invoiceCount:invoices.length,totalAmt:+total.toFixed(2),rawXml:xmlText})});
+    if(res.ok){toast('Saved to history');loadSavedFiles();}
+  }catch{/* no DB — silently skip */}
+}
+async function loadSavedFiles(){
+  try{
+    const res=await fetch('/api/transmissions');
+    if(!res.ok){$('savedPanel').classList.add('hidden');return;}
+    const files=await res.json();
+    $('savedPanel').classList.remove('hidden');
+    $('savedToggleLabel').textContent=files.length?`${files.length} file${files.length!==1?'s':''}  ▾`:'0 files  ▾';
+    renderSavedFiles(files);
+  }catch{$('savedPanel').classList.add('hidden');}
+}
+function renderSavedFiles(files){
+  const body=$('savedBody');
+  if(!files||!files.length){body.innerHTML='<p class="saved-empty">No saved transmissions yet. Parse XML to save automatically.</p>';return;}
+  body.innerHTML=`<table class="saved-table"><thead><tr>
+    <th>Saved</th><th>Source</th><th>Form</th><th>Vendors</th>
+    <th style="text-align:center">Invoices</th><th style="text-align:right">Total</th><th></th>
+  </tr></thead><tbody>`+
+  files.map(f=>{
+    const d=new Date(f.uploaded_at);
+    const ds=d.toLocaleDateString()+' '+d.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});
+    return`<tr>
+      <td style="white-space:nowrap;color:var(--muted);font-size:12px">${esc(ds)}</td>
+      <td><strong>${esc(f.source_name||'—')}</strong></td>
+      <td style="color:var(--muted)">${esc(f.form_type||'—')}</td>
+      <td>${esc(f.vendors||'—')}</td>
+      <td style="text-align:center">${f.invoice_count||0}</td>
+      <td style="text-align:right;font-variant-numeric:tabular-nums">${money(+f.total_amt)}</td>
+      <td style="white-space:nowrap">
+        <button class="secondary" style="padding:5px 10px;font-size:12px" onclick="loadTransmission(${f.id})">Load</button>
+        <button class="danger" style="padding:5px 10px;font-size:12px;margin-left:4px" onclick="deleteTransmission(${f.id})">&#10005;</button>
+      </td>
+    </tr>`;
+  }).join('')+'</tbody></table>';
+}
+async function loadTransmission(id){
+  try{
+    const res=await fetch(`/api/transmissions?id=${id}`);
+    if(!res.ok)throw new Error();
+    const {raw_xml,source_name}=await res.json();
+    currentSourceName=source_name||'history';
+    lastSavedXml=raw_xml; // don't re-save what we're loading
+    $('xmlInput').value=raw_xml;
+    parseXml(raw_xml);
+    toast('Loaded from history');
+  }catch{toast('Failed to load transmission');}
+}
+async function deleteTransmission(id){
+  if(!confirm('Delete this saved transmission from history?'))return;
+  try{
+    await fetch(`/api/transmissions?id=${id}`,{method:'DELETE'});
+    loadSavedFiles();
+  }catch{toast('Failed to delete');}
+}
+
+// ── Saved panel toggle ─────────────────────────────────────────────────────
+$('savedHdr').onclick=()=>{
+  const body=$('savedBody');
+  const open=!body.classList.contains('hidden');
+  body.classList.toggle('hidden',open);
+  const lbl=$('savedToggleLabel');
+  lbl.textContent=lbl.textContent.replace(/[▾▴]/,open?'▾':'▴');
+};
+
+// ── File input / drag-drop ─────────────────────────────────────────────────
+$('parseBtn').onclick=()=>{currentSourceName='pasted';try{parseXml($('xmlInput').value)}catch(e){showError(e.message)}};
+$('clearBtn').onclick=()=>{$('xmlInput').value='';showError('')};
+$('loadSample').onclick=async()=>{
+  try{const r=await fetch('sample.xml');if(!r.ok)throw new Error('sample.xml not found.');const t=await r.text();currentSourceName='sample.xml';$('xmlInput').value=t;parseXml(t)}catch(e){showError(e.message)}
+};
+$('file').addEventListener('change',e=>{
+  const f=e.target.files[0];if(!f)return;currentSourceName=f.name;
+  const r=new FileReader();r.onload=()=>{$('xmlInput').value=r.result;try{parseXml(r.result)}catch(e){showError(e.message)}};r.readAsText(f);
+});
+['dragenter','dragover'].forEach(ev=>$('drop').addEventListener(ev,e=>{e.preventDefault();$('drop').style.background='#eef6ff'}));
+['dragleave','drop'].forEach(ev=>$('drop').addEventListener(ev,e=>{e.preventDefault();$('drop').style.background='#f8fafc'}));
+$('drop').addEventListener('drop',e=>{
+  const f=e.dataTransfer.files[0];if(!f)return;currentSourceName=f.name;
+  const r=new FileReader();r.onload=()=>{$('xmlInput').value=r.result;try{parseXml(r.result)}catch(err){showError(err.message)}};r.readAsText(f);
+});
+
+// ── Filter / copy / export wiring ──────────────────────────────────────────
+['search','vendor','shipFilter','flagFilter'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',render));
+function rowsToTsv(rows){if(!rows.length)return'';const cols=Object.keys(rows[0]).filter(c=>!(rows[0][c] instanceof Set));return[cols.join('\t'),...rows.map(r=>cols.map(c=>String(r[c]??'').replace(/\t/g,' ').replace(/\r?\n/g,' ')).join('\t'))].join('\n')}
+function exportCsv(rows,name){if(!rows.length)return;const cols=Object.keys(rows[0]).filter(c=>!(rows[0][c] instanceof Set));const csv=[cols.join(','),...rows.map(r=>cols.map(c=>'"'+String(r[c]??'').replace(/"/g,'""')+'"').join(','))].join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download=name;a.click();URL.revokeObjectURL(a.href)}
+function copyRows(rows){navigator.clipboard.writeText(rowsToTsv(rows)).then(()=>toast('Copied rows'))}
+function activeRows(){const tab=document.querySelector('.tab.active').dataset.tab;return tab==='invoices'?filterRows(invoices):tab==='lines'?filterRows(lines):tab==='flags'?flags.filter(passFilters):tab==='summary'?summaries.filter(passFilters):[{rawXml:xmlText}]}
+$('copyVisible').onclick=()=>copyRows(activeRows());
+$('copyInvoices').onclick=()=>copyRows(filterRows(invoices));$('copyLines').onclick=()=>copyRows(filterRows(lines));
+$('copyFlags').onclick=()=>copyRows(flags.filter(passFilters));$('copySummary').onclick=()=>copyRows(summaries.filter(passFilters));
+$('exportInvoices').onclick=()=>exportCsv(filterRows(invoices),'lbm-edi-invoices.csv');
+$('exportLines').onclick=()=>exportCsv(filterRows(lines),'lbm-edi-line-items.csv');
+$('exportFlags').onclick=()=>exportCsv(flags.filter(passFilters),'lbm-edi-audit-flags.csv');
+$('exportSummary').onclick=()=>exportCsv(summaries.filter(passFilters),'lbm-edi-summary.csv');
+$('copyRaw').onclick=()=>navigator.clipboard.writeText(xmlText).then(()=>toast('Copied raw XML'));
+$('copyPretty').onclick=()=>navigator.clipboard.writeText(prettyXml(xmlText)).then(()=>toast('Copied formatted XML'));
+$('formPrev').onclick=()=>{if(currentFormIdx>0){currentFormIdx--;renderFormView();}};
+$('formNext').onclick=()=>{if(currentFormIdx<invoices.length-1){currentFormIdx++;renderFormView();}};
+$('printForm').onclick=()=>window.print();
+
+// ── Tab switching ──────────────────────────────────────────────────────────
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');
+  ['invoices','lines','flags','summary','formview','raw'].forEach(id=>$(id).classList.toggle('hidden',id!==b.dataset.tab));
+  if(b.dataset.tab==='formview')renderFormView();
+});
+
+render();
+loadSavedFiles();
 </script>
 </body>
 </html>
